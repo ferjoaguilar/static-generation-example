@@ -1,0 +1,9 @@
+@import "tailwindcss";
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body { background: #fff; color: #171717; font-family: var(--font-geist-sans), Arial, sans-serif; }
+.language-switcher { align-items: center; background: #fff; border-bottom: 1px solid #e5e7eb; display: flex; gap: 1rem; justify-content: flex-end; padding: .75rem clamp(1rem, 5vw, 5rem); position: relative; z-index: 20; }
+.language-switcher a { color: #34435a; font-weight: 600; text-decoration: none; }
+.language-switcher a[aria-current="page"] { color: #137c6b; text-decoration: underline; }
+.home-page, .status-page { display: grid; gap: 1rem; margin: 5rem auto; max-width: 48rem; padding: 2rem; }
+.home-page a { color: #137c6b; font-size: 1.1rem; }

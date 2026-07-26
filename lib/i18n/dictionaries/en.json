@@ -1,0 +1,5 @@
+{
+  "navigation": { "home": "Home", "licenses": "Tourist licences" },
+  "languageSwitcher": { "label": "Change language", "spanish": "Español", "english": "English" },
+  "errors": { "notFoundTitle": "Page not found", "notFoundDescription": "The requested page does not exist in this language.", "runtimeTitle": "We could not load this page", "runtimeDescription": "Please try again in a few moments." }
+}

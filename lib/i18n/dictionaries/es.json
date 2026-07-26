@@ -1,0 +1,5 @@
+{
+  "navigation": { "home": "Inicio", "licenses": "Licencias turísticas" },
+  "languageSwitcher": { "label": "Cambiar idioma", "spanish": "Español", "english": "English" },
+  "errors": { "notFoundTitle": "Página no encontrada", "notFoundDescription": "La página solicitada no existe en este idioma.", "runtimeTitle": "No pudimos cargar esta página", "runtimeDescription": "Inténtalo de nuevo dentro de unos instantes." }
+}
